@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FreshFold - Digital Laundry System</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+/* ===============================
+   GLOBAL STYLES
+=================================*/
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f9ff;
+    color:#333;
+    line-height:1.6;
+}
+
+section{
+    padding:80px 10%;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:32px;
+    font-weight:700;
+    color:#0a3d62;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:linear-gradient(45deg,#007bff,#00c6ff);
+    color:#fff;
+    border-radius:30px;
+    text-decoration:none;
+    transition:0.4s;
+    margin:5px;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* ===============================
+   NAVIGATION
+=================================*/
+header{
+    position:sticky;
+    top:0;
+    background:#fff;
+    padding:15px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    z-index:1000;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:700;
+    color:#007bff;
+}
+
+nav a{
+    margin-left:20px;
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#007bff;
+}
+
+/* ===============================
+   HERO SECTION
+=================================*/
+.hero{
+    background:linear-gradient(to right,#007bff,#00c6ff);
+    color:#fff;
+    text-align:center;
+    padding:120px 10%;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:18px;
+    margin-bottom:30px;
+}
+
+/* ===============================
+   CARD DESIGN
+=================================*/
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#fff;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    text-align:center;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card i{
+    font-size:40px;
+    color:#007bff;
+    margin-bottom:15px;
+}
+
+/* ===============================
+   TRACKING FLOW
+=================================*/
+.tracking{
+    text-align:center;
+    font-weight:600;
+    color:#007bff;
+}
+
+/* ===============================
+   FOOTER
+=================================*/
+footer{
+    background:#0a3d62;
+    color:#fff;
+    padding:50px 10%;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:30px;
+}
+
+footer h3{
+    margin-bottom:15px;
+}
+
+footer a{
+    color:#fff;
+    text-decoration:none;
+    display:block;
+    margin-bottom:8px;
+    font-size:14px;
+}
+
+footer a:hover{
+    text-decoration:underline;
+}
+
+.social i{
+    margin-right:10px;
+    font-size:18px;
+}
+
+/* ===============================
+   RESPONSIVE
+=================================*/
+@media(max-width:768px){
+    .hero h1{
+        font-size:32px;
+    }
+    nav{
+        display:none;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<!-- ===============================
+   HEADER
+=================================-->
+<header>
+    <div class="logo"><i class="fa-solid fa-shirt"></i> FreshFold</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Services</a>
+        <a href="#">Booking</a>
+        <a href="#">Tracking</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<!-- ===============================
+   HERO SECTION
+=================================-->
+<section class="hero">
+    <h1>Smart Digital Laundry Pickup & Delivery</h1>
+    <p>Fast • Reliable • Affordable Laundry Solutions at Your Doorstep</p>
+    <a href="#" class="btn">Book Now</a>
+    <a href="#" class="btn">View Services</a>
+</section>
+
+<!-- ===============================
+   USER ACCOUNTS
+=================================-->
+<section>
+<h2>User Accounts & Profiles</h2>
+<div class="cards">
+    <div class="card">
+        <i class="fa-solid fa-user-plus"></i>
+        <h3>Signup / Login</h3>
+        <p>Email, Mobile OTP & Social Login Options</p>
+    </div>
+    <div class="card">
+        <i class="fa-solid fa-id-card"></i>
+        <h3>Profile Management</h3>
+        <p>Manage Name, Address & Preferences</p>
+    </div>
+    <div class="card">
+        <i class="fa-solid fa-location-dot"></i>
+        <h3>Address Book</h3>
+        <p>Store Multiple Pickup & Delivery Locations</p>
+    </div>
+</div>
+</section>
+
+<!-- ===============================
+   SERVICES
+=================================-->
+<section>
+<h2>Our Services</h2>
+<div class="cards">
+    <div class="card">
+        <i class="fa-solid fa-soap"></i>
+        <h3>Wash & Fold</h3>
+        <p>Professional washing & hygienic packaging</p>
+    </div>
+    <div class="card">
+        <i class="fa-solid fa-spray-can-sparkles"></i>
+        <h3>Dry Cleaning</h3>
+        <p>Premium care for delicate fabrics</p>
+    </div>
+    <div class="card">
+        <i class="fa-solid fa-shirt"></i>
+        <h3>Ironing</h3>
+        <p>Wrinkle-free crisp finish</p>
+    </div>
+    <div class="card">
+        <i class="fa-solid fa-star"></i>
+        <h3>Specialty Care</h3>
+        <p>Designer wear & woolens care</p>
+    </div>
+</div>
+</section>
+
+<!-- ===============================
+   ORDER BOOKING
+=================================-->
+<section>
+<h2>Order Booking</h2>
+<div class="cards">
+    <div class="card">
+        <i class="fa-solid fa-calendar-check"></i>
+        <h3>Select Pickup Time</h3>
+    </div>
+    <div class="card">
+        <i class="fa-solid fa-truck"></i>
+        <h3>Select Delivery Time</h3>
+    </div>
+    <div class="card">
+        <i class="fa-solid fa-pen"></i>
+        <h3>Add Special Instructions</h3>
+    </div>
+</div>
+</section>
+
+<!-- ===============================
+   ORDER TRACKING
+=================================-->
+<section>
+<h2>Real-Time Order Tracking</h2>
+<p class="tracking">
+Requested → Picked Up → In Process → Quality Check → Out for Delivery → Delivered
+</p>
+</section>
+
+<!-- ===============================
+   PRICING & PAYMENT
+=================================-->
+<section>
+<h2>Pricing & Secure Payment</h2>
+<div class="cards">
+    <div class="card">
+        <i class="fa-solid fa-calculator"></i>
+        <h3>Transparent Pricing</h3>
+        <p>No hidden charges</p>
+    </div>
+    <div class="card">
+        <i class="fa-solid fa-credit-card"></i>
+        <h3>Multiple Payments</h3>
+        <p>Cards • UPI • Wallets • COD</p>
+    </div>
+    <div class="card">
+        <i class="fa-solid fa-tags"></i>
+        <h3>Promo Codes</h3>
+        <p>Exciting offers & discounts</p>
+    </div>
+</div>
+</section>
+
+<!-- ===============================
+   SUPPORT
+=================================-->
+<section>
+<h2>Customer Support</h2>
+<div class="cards">
+    <div class="card">
+        <i class="fa-solid fa-comments"></i>
+        <h3>In-App Chat</h3>
+    </div>
+    <div class="card">
+        <i class="fa-solid fa-phone"></i>
+        <h3>Call Support</h3>
+    </div>
+    <div class="card">
+        <i class="fa-solid fa-robot"></i>
+        <h3>AI Chatbot</h3>
+    </div>
+</div>
+</section>
+
+<!-- ===============================
+   FOOTER
+=================================-->
+<footer>
+<div class="footer-grid">
+    <div>
+        <h3>FreshFold</h3>
+        <p>Ahmedabad, Gujarat</p>
+        <p>Phone: +91 98765 43210</p>
+        <p>Email: support@freshfold.com</p>
+    </div>
+
+    <div>
+        <h3>Quick Links</h3>
+        <a href="#">Home</a>
+        <a href="#">Services</a>
+        <a href="#">Track Order</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <div>
+        <h3>Follow Us</h3>
+        <div class="social">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-twitter"></i>
+        </div>
+    </div>
+</div>
+</footer>
+
+</body>
+</html>
